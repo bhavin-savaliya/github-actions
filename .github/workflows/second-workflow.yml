@@ -7,9 +7,9 @@ jobs:
         runs-on: ubuntu-latest
         steps:
         - name: "Welcome"
-            run: echo "welcome to the Bhavin World"
+          run: echo "welcome to the Bhavin World"
     bye-job:
         runs-on: ubuntu-latest
         steps:
         - name: "Bye"
-            run: echo "Bye Bhavin World"
+          run: echo "Bye Bhavin World"
