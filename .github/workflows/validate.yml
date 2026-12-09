@@ -18,3 +18,6 @@ jobs:
 
       - name: Validate JS files
         run: test -f script.js
+
+      - name: Validate JS code
+        run: node --checkscript.js
